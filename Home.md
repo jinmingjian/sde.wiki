@@ -2,9 +2,11 @@
 
 * markers/annotations
 * syntax/sementic highlighting
-* referenece resolving: navigation(hyperlinking), finding
+* referenece resolving/finding
+* navigation(hyperlinking)
+* outline/symbol
 * type hierarchy
-* source formatting
+* formatting
 * mark occurrences
 * hover help
 * content assistance proposals,templates
