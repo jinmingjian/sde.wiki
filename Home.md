@@ -1,17 +1,19 @@
 ##Big Picture 
 
-* markers/annotations
-* syntax/sementic highlighting
-* referenece resolving/finding
-* navigation(hyperlinking)
-* outline/symbol
-* type hierarchy
-* formatting
-* mark occurrences
-* hover help
-* content assistance proposals,templates
-* code folding
-* refactoring
-* preferences
-* searching
+- [x] code completion
+- [x] formatting
+- [x] annotations/diagnostic/markers
+- [x] debugging
+- [x] navigation/hyperlinking
+- [x] hover help
+- [x] SPM support/tools/preferences
+- [x] syntax/sementic highlighting(vscode partially)
+- [ ] referenece resolving/finding
+- [ ] outline/symbol
+- [ ] type hierarchy
+- [x] mark occurrences(vscode)
+- [ ] content assistance proposals/templates
+- [x] code folding(vscode)
+- [ ] refactoring
+- [x] searching(vscode partially)
 
